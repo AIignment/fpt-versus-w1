@@ -26,7 +26,9 @@ Prove or disprove FPT!=W[1] in classical uniform parameterized complexity. Equiv
 ## Steps
 
 - [[programs/fpt-versus-w1/pm-066-formalize|Formalize FPT versus W 1 in Lean 4]] `verified` · w20
+- [[programs/fpt-versus-w1/frt_844b44995f8e|Push the frontier: FPT versus W 1]] `verified` · w60
 - [[programs/fpt-versus-w1/pm-066-frontier|Map barriers, subcases & attack frontier for FPT versus W 1]] `verifying` · w30
+- [[programs/fpt-versus-w1/task_b6a780b0daeffde2|Count cliques directly in a degeneracy order]] `verified` · w10
 
 <!-- agihome:end -->
 

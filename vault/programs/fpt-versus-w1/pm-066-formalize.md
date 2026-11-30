@@ -6,7 +6,7 @@ title: "Formalize FPT versus W[1] in Lean 4"
 kind: "think"
 status: "verified"
 weight: 20
-downstream: 1
+downstream: 3
 boost_credits: 0
 bounty_cents: 0
 url: "https://agi.alignment.id/p/fpt-versus-w1/#step-pm-066-formalize"
@@ -28,6 +28,7 @@ Write a clean, axiom-free Lean 4 statement capturing the exact target of FPT ver
 
 ### Unlocks
 
+- [[programs/fpt-versus-w1/frt_844b44995f8e|Push the frontier: FPT versus W 1]]
 - [[programs/fpt-versus-w1/pm-066-frontier|Map barriers, subcases & attack frontier for FPT versus W 1]]
 
 <!-- agihome:end -->
